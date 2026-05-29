@@ -1,0 +1,33 @@
+# Build files
+build/
+build-aux/
+
+# Meson
+meson.build
+meson.info
+meson.log
+
+# Compiled objects
+*.o
+*.lo
+*.la
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# GNOME Builder
+.gnome-builder/
+
+# Flatpak
+.flatpak/
+.flatpak-builder/
+
+# Install
+install/
+DESTDIR/
+
+# Resources
+*~/.local/share/flatpak/

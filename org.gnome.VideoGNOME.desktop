@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Video GNOME
+Comment=Video player with library management for GNOME
+Exec=org.gnome.VideoGNOME
+Icon=org.gnome.VideoGNOME
+Terminal=false
+Categories=AudioVideo;Video;Player;
+StartupWMClass=org.gnome.VideoGNOME
+
+[Desktop Action new-window]
+Name=New Window
+Exec=org.gnome.VideoGNOME

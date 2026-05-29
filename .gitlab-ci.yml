@@ -1,0 +1,25 @@
+stages:
+  - build
+  - test
+
+variables:
+  MESON_ARGS: "--prefix=/usr"
+
+build:
+  stage: build
+  image: registry.gitlab.gnome.org/gnome/gnome-runtime-images/gnome:44
+  script:
+    - meson setup build ${MESON_ARGS}
+    - ninja -C build
+  artifacts:
+    paths:
+      - build/
+
+flatpak:
+  stage: build
+  image: registry.gitlab.gnome.org/gnome/flatpak/flatpak:44
+  script:
+    - flatpak-builder --user --install build-dir org.gnome.VideoGNOME.json
+  artifacts:
+    paths:
+      - build-dir/

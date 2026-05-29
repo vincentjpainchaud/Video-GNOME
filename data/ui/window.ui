@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk4" version="4.0"/>
+  <requires lib="libadwaita" version="1.0"/>
+  
+  <template class="VideoGNOMEWindow" parent="AdwApplicationWindow">
+    <property name="title">Video GNOME</property>
+    <property name="default-width">800</property>
+    <property name="default-height">600</property>
+    
+    <child>
+      <object class="GtkBox" id="main_box">
+        <property name="orientation">horizontal</property>
+        
+        <child>
+          <object class="AdwSplitView" id="split_view">
+            <property name="show-sidebar">True</property>
+            
+            <child type="sidebar">
+              <object class="GtkBox" id="library_panel">
+                <property name="orientation">vertical</property>
+                
+                <child>
+                  <object class="GtkBox" id="header_box">
+                    <property name="margin-all">12</property>
+                    <child>
+                      <object class="GtkLabel" id="library_header">
+                        <property name="label">My Videos</property>
+                        <property name="halign">start</property>
+                        <style>
+                          <class name="title-2"/>
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                
+                <child>
+                  <object class="GtkScrolledWindow" id="library_scrolled">
+                    <property name="hexpand">True</property>
+                    <property name="vexpand">True</property>
+                    <child>
+                      <object class="GtkListBox" id="library_view">
+                        <property name="selection-mode">single</property>
+                        <property name="activate-on-single-click">True</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+            
+            <child type="content">
+              <object class="GtkBox" id="video_panel">
+                <property name="orientation">vertical</property>
+                
+                <child>
+                  <object class="GtkBox" id="video_box">
+                    <property name="hexpand">True</property>
+                    <property name="vexpand">True</property>
+                    <child>
+                      <object class="GtkPicture" id="video_player_widget">
+                        <property name="hexpand">True</property>
+                        <property name="vexpand">True</property>
+                        <property name="keep-aspect-ratio">True</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                
+                <child>
+                  <object class="GtkBox" id="controls_box">
+                    <property name="margin-all">12</property>
+                    <style>
+                      <class name="controls"/>
+                    </style>
+                    
+                    <child>
+                      <object class="GtkButton" id="play_button">
+                        <property name="icon-name">media-playback-start-symbolic</property>
+                        <style>
+                          <class name="circular"/>
+                        </style>
+                      </object>
+                    </child>
+                    
+                    <child>
+                      <object class="GtkScale" id="progress_scale">
+                        <property name="hexpand">True</property>
+                        <property name="orientation">horizontal</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">0</property>
+                            <property name="upper">100</property>
+                            <property name="step-increment">1</property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                    
+                    <child>
+                      <object class="GtkButton" id="volume_button">
+                        <property name="icon-name">audio-volume-high-symbolic</property>
+                        <style>
+                          <class name="circular"/>
+                        </style>
+                      </object>
+                    </child>
+                    
+                    <child>
+                      <object class="GtkScale" id="volume_scale">
+                        <property name="orientation">horizontal</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">0</property>
+                            <property name="upper">100</property>
+                            <property name="step-increment">1</property>
+                            <property name="value">100</property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                    
+                    <child>
+                      <object class="GtkButton" id="fullscreen_button">
+                        <property name="icon-name">view-fullscreen-symbolic</property>
+                        <style>
+                          <class name="circular"/>
+                        </style>
+                      </object>
+                    </child>
+                    
+                    <child>
+                      <object class="GtkButton" id="edit_button">
+                        <property name="icon-name">document-edit-symbolic</property>
+                        <style>
+                          <class name="circular"/>
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

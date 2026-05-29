@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/gnome/VideoGNOME">
+    <file>ui/window.ui</file>
+    <file>icons/video-gnome.svg</file>
+  </gresource>
+</gresources>

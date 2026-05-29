@@ -1,0 +1,30 @@
+{
+    "app-id": "org.gnome.VideoGNOME",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "44",
+    "sdk": "org.gnome.Sdk",
+    "sdk-extensions": ["org.freedesktop.Sdk.Extension.gstreamer-plugins-bad"],
+    "command": "org.gnome.VideoGNOME",
+    "finish-args": [
+        "--share=ipc",
+        "--socket=wayland",
+        "--socket=x11",
+        "--filesystem=host",
+        "--device=dri",
+        "--talk-name=org.freedesktop.Notifications",
+        "--talk-name=org.gnome.SessionManager"
+    ],
+    "modules": [
+        {
+            "name": "video-gnome",
+            "buildsystem": "meson",
+            "build-commands": ["meson setup --prefix=/app --buildtype=release build", "ninja -C build"],
+            "sources": [
+                {
+                    "type": "dir",
+                    "path": "."
+                }
+            ]
+        }
+    ]
+}

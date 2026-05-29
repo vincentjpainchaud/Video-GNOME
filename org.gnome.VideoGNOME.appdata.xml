@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.gnome.VideoGNOME</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  
+  <name>Video GNOME</name>
+  <summary>Video player with library management for GNOME</summary>
+  <description>
+    <p>
+      Video GNOME is a modern video player application for GNOME that combines 
+      the powerful playback capabilities of VLC with the library management 
+      approach of Cinema.
+    </p>
+    <p>
+      Features:
+      <item>High-performance video playback using GStreamer</item>
+      <item>Automatic library synchronization from ~/Videos</item>
+      <item>Edit video metadata (name, cover image)</item>
+      <item>Modern GNOME 44+ user interface with libadwaita</item>
+      <item>Fullscreen playback support</item>
+      <item>Volume and playback controls</item>
+    </p>
+  </description>
+  
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+    <category>Player</category>
+  </categories>
+  
+  <keywords>
+    <keyword>video</keyword>
+    <keyword>player</keyword>
+    <keyword>library</keyword>
+    <keyword>movie</keyword>
+    <keyword>gnome</keyword>
+  </keywords>
+  
+  <url type="homepage">https://github.com/vincentjpainchaud/Video-GNOME</url>
+  <url type="bugtracker">https://github.com/vincentjpainchaud/Video-GNOME/issues</url>
+  
+  <launchable type="desktop-id">org.gnome.VideoGNOME.desktop</launchable>
+  
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/vincentjpainchaud/Video-GNOME/main/data/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  
+  <releases>
+    <release version="0.1.0" date="2024-01-01">
+      <description>
+        <p>Initial release of Video GNOME</p>
+        <p>Features:</p>
+        <item>Basic video playback</item>
+        <item>Library synchronization</item>
+        <item>Metadata editing</item>
+      </description>
+    </release>
+  </releases>
+  
+  <content_rating type="oars-1.1"/>
+</component>
